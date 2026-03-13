@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.code-workspace
+
+# Cursor
+.cursor/
+
+# Node (if build tools are added later)
+node_modules/
+package-lock.json
+
+# Composer
+vendor/
+
+# WordPress (do not track WP core)
+# This repo only tracks the plugin itself
+
+# Build artifacts
+*.zip

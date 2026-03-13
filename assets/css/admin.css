@@ -1,0 +1,253 @@
+/**
+ * The Simpler Contact Form — Admin styles.
+ *
+ * @package    The_Simpler
+ * @subpackage Contact_Form
+ * @since      1.0.0
+ */
+
+.the-simpler-cf-admin-wrap {
+	max-width: 720px;
+}
+.the-simpler-cf-admin-wrap--log {
+	max-width: 100%;
+}
+
+.the-simpler-cf-settings-form .form-table th {
+	width: 180px;
+}
+
+.the-simpler-cf-log-description {
+	margin-bottom: 1em;
+	color: #50575e;
+}
+
+.the-simpler-cf-log-count {
+	margin-bottom: 0.5em;
+}
+
+.the-simpler-cf-log-table .column-date {
+	width: 140px;
+}
+
+.the-simpler-cf-log-table .column-message {
+	max-width: 280px;
+}
+
+.the-simpler-cf-log-table .column-subject {
+	max-width: 180px;
+}
+
+.the-simpler-cf-log-table .column-email a {
+	word-break: break-all;
+}
+
+/* Status dot (red / yellow / green) */
+.the-simpler-cf-status-dot {
+	display: inline-block;
+	width: 12px;
+	height: 12px;
+	border-radius: 50%;
+	vertical-align: middle;
+}
+.the-simpler-cf-status-dot.the-simpler-cf-status--new {
+	background: #d63638;
+}
+.the-simpler-cf-status-dot.the-simpler-cf-status--progress {
+	background: #dba617;
+}
+.the-simpler-cf-status-dot.the-simpler-cf-status--done {
+	background: #00a32a;
+}
+
+/* Log table layout */
+.the-simpler-cf-admin-wrap .the-simpler-cf-log-table {
+	table-layout: auto;
+}
+.the-simpler-cf-log-table tbody td {
+	vertical-align: top;
+}
+.the-simpler-cf-log-table tbody td.column-comment {
+	padding-top: 10px;
+	padding-right: 16px;
+	max-width: 280px;
+}
+.the-simpler-cf-log-table tbody td.column-actions {
+	padding-top: 10px;
+	white-space: nowrap;
+	vertical-align: top;
+	min-width: 90px;
+	width: 90px;
+}
+
+/* Log row form (status + comment + update) */
+.the-simpler-cf-log-row-form {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	max-width: 100%;
+	box-sizing: border-box;
+}
+.the-simpler-cf-log-form-row--actions {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	flex-wrap: nowrap;
+}
+.the-simpler-cf-log-row-form .the-simpler-cf-log-status-select {
+	width: auto;
+	min-width: 100px;
+	max-width: 120px;
+	height: 30px;
+	margin: 0;
+	flex-shrink: 0;
+}
+.the-simpler-cf-log-row-form .the-simpler-cf-log-form-row--actions .button {
+	margin: 0;
+	height: 30px;
+	line-height: 1;
+	padding: 0 10px;
+	flex-shrink: 0;
+}
+.the-simpler-cf-log-row-form .the-simpler-cf-log-comment-input {
+	width: 100%;
+	min-width: 0;
+	min-height: 48px;
+	resize: vertical;
+	margin: 0;
+	box-sizing: border-box;
+	max-width: 100%;
+}
+.the-simpler-cf-log-table .column-status {
+	width: 52px;
+	padding-left: 12px;
+}
+.the-simpler-cf-log-table .column-comment {
+	min-width: 200px;
+}
+.the-simpler-cf-log-delete-btn {
+	display: inline-block;
+	height: 30px;
+	line-height: 28px;
+	padding: 0 10px;
+	margin: 0;
+	box-sizing: border-box;
+	vertical-align: middle;
+	white-space: nowrap;
+}
+
+.the-simpler-cf-admin-wrap h2.title + .description {
+	margin-top: -0.5em;
+	margin-bottom: 1em;
+}
+
+/* Form builder */
+.the-simpler-cf-form-builder {
+	margin: 1em 0;
+	max-width: 900px;
+}
+
+.the-simpler-cf-form-builder-list {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+}
+
+.the-simpler-cf-form-builder-row {
+	display: grid;
+	grid-template-columns: 120px 1fr 140px auto auto 1fr;
+	gap: 10px;
+	align-items: start;
+	padding: 12px 14px;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+.the-simpler-cf-form-builder-row .the-simpler-cf-fb-cell {
+	min-width: 0;
+}
+
+.the-simpler-cf-form-builder-row .the-simpler-cf-fb-type select {
+	width: 100%;
+	max-width: 120px;
+}
+
+.the-simpler-cf-form-builder-row .the-simpler-cf-fb-label input,
+.the-simpler-cf-form-builder-row .the-simpler-cf-fb-name input {
+	width: 100%;
+}
+
+.the-simpler-cf-form-builder-row .the-simpler-cf-fb-name input {
+	font-family: monospace;
+	font-size: 12px;
+}
+
+.the-simpler-cf-form-builder-row .the-simpler-cf-fb-required {
+	white-space: nowrap;
+}
+
+.the-simpler-cf-form-builder-row .the-simpler-cf-fb-options {
+	grid-column: 2 / -1;
+}
+
+.the-simpler-cf-form-builder-row .the-simpler-cf-fb-options.the-simpler-cf-fb-options-hidden {
+	display: none;
+}
+
+.the-simpler-cf-form-builder-row .the-simpler-cf-fb-options textarea {
+	width: 100%;
+	min-height: 52px;
+	resize: vertical;
+}
+
+.the-simpler-cf-form-builder-row .the-simpler-cf-fb-actions {
+	display: flex;
+	gap: 4px;
+	flex-wrap: wrap;
+}
+
+.the-simpler-cf-form-builder-row .the-simpler-cf-fb-actions .button {
+	margin: 0;
+}
+
+#the-simpler-cf-add-field {
+	margin-top: 0.5em;
+}
+
+/* Form colors */
+.the-simpler-cf-color-fields .the-simpler-cf-color-row {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	margin-bottom: 8px;
+}
+
+.the-simpler-cf-color-fields .the-simpler-cf-color-row label {
+	width: 140px;
+	margin: 0;
+}
+
+.the-simpler-cf-color-fields .the-simpler-cf-color-input {
+	width: 90px;
+	font-family: monospace;
+}
+
+.the-simpler-cf-color-fields .the-simpler-cf-color-picker {
+	width: 36px;
+	height: 32px;
+	padding: 2px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	cursor: pointer;
+	background: #fff;
+}
+
+/* Tabs */
+.the-simpler-cf-tabs {
+	margin-bottom: 1em;
+}
+
+.the-simpler-cf-tab-panel {
+	min-height: 200px;
+}

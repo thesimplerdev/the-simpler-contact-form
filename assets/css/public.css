@@ -1,0 +1,264 @@
+/**
+ * The Simpler Contact Form — Frontend form styles.
+ *
+ * @package    The_Simpler
+ * @subpackage Contact_Form
+ * @since      1.0.0
+ */
+
+.the-simpler-cf-form {
+	--the-simpler-cf-border: 1px solid #dcdcde;
+	--the-simpler-cf-radius: 6px;
+	--the-simpler-cf-space: 1rem;
+	--the-simpler-cf-focus: 0 0 0 2px #2271b1;
+	--the-simpler-cf-bg: #fff;
+	--the-simpler-cf-text: #1e1e1e;
+	--the-simpler-cf-muted: #50575e;
+	--the-simpler-cf-btn-bg: #2271b1;
+	--the-simpler-cf-btn-hover: #135e96;
+	--the-simpler-cf-error: #b32d2e;
+	--the-simpler-cf-success: #00a32a;
+	max-width: 32rem;
+	margin: 0 auto;
+	padding: var(--the-simpler-cf-space) 0;
+}
+
+@media (prefers-color-scheme: dark) {
+	.the-simpler-cf-form {
+		--the-simpler-cf-border: 1px solid #3c434a;
+		--the-simpler-cf-bg: #1d2327;
+		--the-simpler-cf-text: #f0f0f1;
+		--the-simpler-cf-muted: #a7aaad;
+		--the-simpler-cf-btn-bg: #2271b1;
+		--the-simpler-cf-btn-hover: #135e96;
+		--the-simpler-cf-focus: 0 0 0 2px #72aee6;
+	}
+}
+
+.the-simpler-cf-message {
+	padding: var(--the-simpler-cf-space);
+	border-radius: var(--the-simpler-cf-radius);
+	margin-bottom: var(--the-simpler-cf-space);
+}
+
+.the-simpler-cf-message--success {
+	background: #edfaef;
+	border: var(--the-simpler-cf-border);
+	color: var(--the-simpler-cf-success);
+}
+
+.the-simpler-cf-message--error {
+	background: #fcf0f1;
+	border: var(--the-simpler-cf-border);
+	color: var(--the-simpler-cf-error);
+}
+
+.the-simpler-cf-error-list {
+	margin: 0;
+	padding-left: 1.25rem;
+}
+
+.the-simpler-cf-field {
+	margin-bottom: 1.25rem;
+}
+
+.the-simpler-cf-field label {
+	display: block;
+	font-weight: 500;
+	margin-bottom: 0.35rem;
+	color: var(--the-simpler-cf-label-color, #1e1e1e);
+}
+
+.the-simpler-cf-required {
+	color: var(--the-simpler-cf-error);
+}
+
+.the-simpler-cf-field input[type="text"],
+.the-simpler-cf-field input[type="email"],
+.the-simpler-cf-field input[type="tel"],
+.the-simpler-cf-field input[type="number"],
+.the-simpler-cf-field input[type="date"],
+.the-simpler-cf-field select,
+.the-simpler-cf-field textarea {
+	width: 100%;
+	max-width: 100%;
+	padding: 0.5rem 0.75rem;
+	font-size: 1rem;
+	line-height: 1.5;
+	border: var(--the-simpler-cf-border);
+	border-radius: var(--the-simpler-cf-radius);
+	background: var(--the-simpler-cf-input-bg, #fff);
+	color: #1e1e1e;
+	box-sizing: border-box;
+}
+
+.the-simpler-cf-field input:focus,
+.the-simpler-cf-field select:focus,
+.the-simpler-cf-field textarea:focus {
+	outline: none;
+	box-shadow: var(--the-simpler-cf-focus);
+}
+
+.the-simpler-cf-field textarea {
+	min-height: 8rem;
+	resize: vertical;
+}
+
+.the-simpler-cf-submit {
+	margin-top: 1.5rem;
+	margin-bottom: 0;
+}
+
+.the-simpler-cf-button {
+	display: inline-block;
+	padding: 0.5rem 1.25rem;
+	font-size: 1rem;
+	font-weight: 500;
+	line-height: 1.5;
+	color: #fff;
+	background: var(--the-simpler-cf-label-color, #1e1e1e);
+	border: none;
+	border-radius: var(--the-simpler-cf-radius);
+	cursor: pointer;
+	transition: opacity 0.15s ease;
+}
+
+.the-simpler-cf-button:hover,
+.the-simpler-cf-button:focus {
+	opacity: 0.9;
+	color: #fff;
+}
+
+.the-simpler-cf-button:focus {
+	outline: none;
+	box-shadow: var(--the-simpler-cf-focus);
+}
+
+@media (max-width: 480px) {
+	.the-simpler-cf-form {
+		padding-left: var(--the-simpler-cf-space);
+		padding-right: var(--the-simpler-cf-space);
+	}
+}
+
+/* ── Contact Page Layout ── */
+
+.the-simpler-cf-contact-page {
+	max-width: 64rem;
+	margin: 0 auto;
+}
+
+.the-simpler-cf-contact-page-map {
+	margin-bottom: 2rem;
+}
+
+.the-simpler-cf-contact-page-body {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 2rem;
+	align-items: start;
+}
+
+.the-simpler-cf-contact-page-body--full {
+	grid-template-columns: 1fr;
+}
+
+.the-simpler-cf-contact-page-form .the-simpler-cf-form {
+	max-width: none;
+	margin: 0;
+}
+
+@media (max-width: 768px) {
+	.the-simpler-cf-contact-page-body {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* ── Map Embed ── */
+
+.the-simpler-cf-map {
+	width: 100%;
+	border-radius: 8px;
+	overflow: hidden;
+	border: 1px solid #dcdcde;
+}
+
+.the-simpler-cf-map iframe {
+	display: block;
+}
+
+/* ── Contact Info Block ── */
+
+.the-simpler-cf-contact-info {
+	display: flex;
+	flex-direction: column;
+	gap: 1rem;
+}
+
+.the-simpler-cf-info-item {
+	display: flex;
+	gap: 0.75rem;
+	align-items: flex-start;
+	line-height: 1.5;
+}
+
+.the-simpler-cf-info-icon {
+	flex-shrink: 0;
+	color: #50575e;
+	margin-top: 2px;
+}
+
+.the-simpler-cf-info-text {
+	color: #1e1e1e;
+}
+
+.the-simpler-cf-info-item a.the-simpler-cf-info-text {
+	color: #2271b1;
+	text-decoration: none;
+}
+
+.the-simpler-cf-info-item a.the-simpler-cf-info-text:hover {
+	text-decoration: underline;
+}
+
+/* ── Social Media Links ── */
+
+.the-simpler-cf-social {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75rem;
+	margin-top: 1.5rem;
+}
+
+.the-simpler-cf-social-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	background: #f0f0f1;
+	color: #50575e;
+	transition: background 0.15s ease, color 0.15s ease;
+}
+
+.the-simpler-cf-social-link:hover,
+.the-simpler-cf-social-link:focus {
+	background: #2271b1;
+	color: #fff;
+}
+
+.the-simpler-cf-social-link svg {
+	width: 20px;
+	height: 20px;
+}
+
+@media (prefers-color-scheme: dark) {
+	.the-simpler-cf-info-icon { color: #a7aaad; }
+	.the-simpler-cf-info-text { color: #f0f0f1; }
+	.the-simpler-cf-info-item a.the-simpler-cf-info-text { color: #72aee6; }
+	.the-simpler-cf-social-link { background: #2c3338; color: #a7aaad; }
+	.the-simpler-cf-social-link:hover,
+	.the-simpler-cf-social-link:focus { background: #2271b1; color: #fff; }
+	.the-simpler-cf-map { border-color: #3c434a; }
+}
